@@ -1,0 +1,31 @@
+
+
+.card{
+    height: 250px;
+    width: 250px;
+    border: yellow solid 1px;
+    text-align: left;
+    text-decoration: solid;
+    margin-left: 50px;
+    
+}
+
+.card2{
+    height: 250px;
+    width: 250px;
+    border: yellow solid 1px;
+    text-align: left;
+    text-decoration: solid;
+    margin-left: 50px;
+    margin: 25px;
+    
+
+}
+
+.card-title{
+    border-bottom: 1px solid black;
+    padding-bottom: 10px;
+    padding-top: 5px;
+    text-align: center;
+    
+}

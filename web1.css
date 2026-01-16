@@ -1,0 +1,32 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+.nev{
+    display: flex;
+    background-color: azure;
+    border: 1px solid transparent;
+    padding: 20px 0px ;
+    margin: 0px;
+}
+
+ul li{
+    list-style: none;
+    margin-left: 20px ;
+}
+
+.container{
+    display: flex;
+    margin-left: 0px;
+}
+
+.card{
+    
+    margin: 10px;
+}
+
+.nav-home{
+    height: 30px;
+    width: 30px;
+    margin-top: 5px;
+}

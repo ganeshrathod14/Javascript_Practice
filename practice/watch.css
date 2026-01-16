@@ -1,0 +1,25 @@
+body {
+  height: 100vh;
+  color: green;
+  background: rgb(0, 0, 0);
+/* font-family: "Share Tech Mono", monospace ,bold; */
+}
+@font-face {
+  font-family: "Hackdaddy";
+  src: url("https://www.1001fonts.com/hackdaddy-font.html-Regular.ttf") format("truetype");
+}
+body , .hacker-text {
+  font-family: "Hackdaddy", monospace;
+  color: #00ff00;
+}
+
+
+/*#clock {
+  color: #000000;
+  font-size: 60px;
+  font-family: monospace;
+}
+#clock:hover{
+    
+    border: skyblue solid 3px; 
+} */
